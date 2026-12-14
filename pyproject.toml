@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounded-or-not"
+version = "0.1.0"
+description = "Per-claim support checker: does the reference actually back what the AI answer claims?"
+requires-python = ">=3.11"
+authors = ["Sohom <hi@sxohom.xyz>"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
